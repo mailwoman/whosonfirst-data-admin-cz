@@ -9,6 +9,20 @@
     "geom:bbox":"15.09637,50.68588,15.09637,50.68588",
     "geom:latitude":50.68588,
     "geom:longitude":15.09637,
+    "gn:admin1_code":"83",
+    "gn:admin2_code":"0513",
+    "gn:asciiname":"Bursin",
+    "gn:country_code":"CZ",
+    "gn:dem":428,
+    "gn:elevation":485,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118703,
+    "gn:latitude":50.68588,
+    "gn:longitude":15.09637,
+    "gn:modification_date":"2024-11-01",
+    "gn:name":"Bur\u0161\u00edn",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682473 (Libereck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118703: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118703"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +72,7 @@
         }
     ],
     "wof:id":9895016244,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Bur\u0161\u00edn",
     "wof:parent_id":85682473,
     "wof:placetype":"locality",

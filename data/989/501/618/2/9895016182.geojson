@@ -9,6 +9,19 @@
     "geom:bbox":"15.84408,50.1742,15.84408,50.1742",
     "geom:latitude":50.1742,
     "geom:longitude":15.84408,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"0521",
+    "gn:asciiname":"Kluky",
+    "gn:country_code":"CZ",
+    "gn:dem":258,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3073550,
+    "gn:latitude":50.1742,
+    "gn:longitude":15.84408,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Kluky",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682465 (Kr\u00e1lov\u00e9hradeck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3073550: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3073550"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016182,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Kluky",
     "wof:parent_id":85682465,
     "wof:placetype":"locality",

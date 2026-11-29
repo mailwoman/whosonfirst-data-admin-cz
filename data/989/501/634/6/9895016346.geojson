@@ -9,7 +9,21 @@
     "geom:bbox":"16.60052,49.32869,16.60052,49.32869",
     "geom:latitude":49.32869,
     "geom:longitude":16.60052,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"0641",
+    "gn:asciiname":"Sebrov-Katerina",
+    "gn:country_code":"CZ",
+    "gn:dem":340,
+    "gn:elevation":338,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13580274,
+    "gn:latitude":49.32869,
+    "gn:longitude":16.60052,
+    "gn:modification_date":"2026-01-29",
+    "gn:name":"\u0160ebrov-Kate\u0159ina",
     "gn:population":845,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF region 85682423 (Jihomoravsk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13580274: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13580274"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +73,7 @@
         }
     ],
     "wof:id":9895016346,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"\u0160ebrov-Kate\u0159ina",
     "wof:parent_id":85682423,
     "wof:placetype":"locality",

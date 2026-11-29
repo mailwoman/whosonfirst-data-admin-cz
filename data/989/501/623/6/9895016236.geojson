@@ -9,7 +9,21 @@
     "geom:bbox":"14.51716,49.54455,14.51716,49.54455",
     "geom:latitude":49.54455,
     "geom:longitude":14.51716,
+    "gn:admin1_code":"88",
+    "gn:admin2_code":"020B",
+    "gn:asciiname":"Moninec",
+    "gn:country_code":"CZ",
+    "gn:dem":487,
+    "gn:elevation":600,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118157,
+    "gn:latitude":49.54455,
+    "gn:longitude":14.51716,
+    "gn:modification_date":"2024-10-22",
+    "gn:name":"Moninec",
     "gn:population":2,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF region 85682461 (St\u0159edo\u010desk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118157: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118157"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +73,7 @@
         }
     ],
     "wof:id":9895016236,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Moninec",
     "wof:parent_id":85682461,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"17.23246,49.16897,17.23246,49.16897",
     "geom:latitude":49.16897,
     "geom:longitude":17.23246,
+    "gn:admin1_code":"90",
+    "gn:admin2_code":"0721",
+    "gn:asciiname":"Chvalnov-Lisky",
+    "gn:country_code":"CZ",
+    "gn:dem":331,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562483,
+    "gn:latitude":49.16897,
+    "gn:longitude":17.23246,
+    "gn:modification_date":"2026-01-23",
+    "gn:name":"Chvalnov-L\u00edsky",
     "gn:population":231,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682419 (Zl\u00ednsk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562483: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562483"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895016323,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Chvalnov-L\u00edsky",
     "wof:parent_id":85682419,
     "wof:placetype":"locality",

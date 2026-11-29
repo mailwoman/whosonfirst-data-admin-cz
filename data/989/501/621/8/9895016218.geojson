@@ -9,6 +9,19 @@
     "geom:bbox":"15.09567,49.35973,15.09567,49.35973",
     "geom:latitude":49.35973,
     "geom:longitude":15.09567,
+    "gn:admin1_code":"80",
+    "gn:admin2_code":"0633",
+    "gn:asciiname":"Knizata",
+    "gn:country_code":"CZ",
+    "gn:dem":655,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12494130,
+    "gn:latitude":49.35973,
+    "gn:longitude":15.09567,
+    "gn:modification_date":"2022-09-22",
+    "gn:name":"Kn\u00ed\u017eata",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682429 (Vyso\u010dina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12494130: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12494130"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016218,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Kn\u00ed\u017eata",
     "wof:parent_id":85682429,
     "wof:placetype":"locality",

@@ -9,6 +9,20 @@
     "geom:bbox":"13.65386,49.70911,13.65386,49.70911",
     "geom:latitude":49.70911,
     "geom:longitude":13.65386,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"0326",
+    "gn:asciiname":"Hamplov",
+    "gn:country_code":"CZ",
+    "gn:dem":409,
+    "gn:elevation":450,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118698,
+    "gn:latitude":49.70911,
+    "gn:longitude":13.65386,
+    "gn:modification_date":"2024-11-01",
+    "gn:name":"Hamplov",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682433 (Plze\u0148sk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118698: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118698"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +72,7 @@
         }
     ],
     "wof:id":9895016242,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Hamplov",
     "wof:parent_id":85682433,
     "wof:placetype":"locality",

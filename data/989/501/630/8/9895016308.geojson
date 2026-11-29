@@ -9,7 +9,20 @@
     "geom:bbox":"16.1939,49.79808,16.1939,49.79808",
     "geom:latitude":49.79808,
     "geom:longitude":16.1939,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"0533",
+    "gn:asciiname":"Porici u Litomysle",
+    "gn:country_code":"CZ",
+    "gn:dem":470,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562350,
+    "gn:latitude":49.79808,
+    "gn:longitude":16.1939,
+    "gn:modification_date":"2026-01-23",
+    "gn:name":"Po\u0159\u00ed\u010d\u00ed u Litomy\u0161le",
     "gn:population":528,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682443 (Pardubick\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562350: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562350"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895016308,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Po\u0159\u00ed\u010d\u00ed u Litomy\u0161le",
     "wof:parent_id":85682443,
     "wof:placetype":"locality",

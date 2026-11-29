@@ -9,6 +9,19 @@
     "geom:bbox":"12.65801,49.49099,12.65801,49.49099",
     "geom:latitude":49.49099,
     "geom:longitude":12.65801,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"0321",
+    "gn:asciiname":"Dolni Hut",
+    "gn:country_code":"CZ",
+    "gn:dem":629,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13526850,
+    "gn:latitude":49.49099,
+    "gn:longitude":12.65801,
+    "gn:modification_date":"2025-09-25",
+    "gn:name":"Doln\u00ed Hu\u0165",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682433 (Plze\u0148sk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13526850: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13526850"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016280,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Doln\u00ed Hu\u0165",
     "wof:parent_id":85682433,
     "wof:placetype":"locality",

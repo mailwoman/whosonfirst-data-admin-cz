@@ -9,6 +9,19 @@
     "geom:bbox":"12.57295,50.21917,12.57295,50.21917",
     "geom:latitude":50.21917,
     "geom:longitude":12.57295,
+    "gn:admin1_code":"81",
+    "gn:admin2_code":"0413",
+    "gn:asciiname":"Hrebeny",
+    "gn:country_code":"CZ",
+    "gn:dem":480,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13526742,
+    "gn:latitude":50.21917,
+    "gn:longitude":12.57295,
+    "gn:modification_date":"2025-09-21",
+    "gn:name":"H\u0159ebeny",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682447 (Karlovarsk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13526742: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13526742"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016267,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"H\u0159ebeny",
     "wof:parent_id":85682447,
     "wof:placetype":"locality",

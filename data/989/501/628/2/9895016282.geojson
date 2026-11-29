@@ -9,6 +9,19 @@
     "geom:bbox":"13.26728,49.25151,13.26728,49.25151",
     "geom:latitude":49.25151,
     "geom:longitude":13.26728,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"0322",
+    "gn:asciiname":"Chrepice",
+    "gn:country_code":"CZ",
+    "gn:dem":826,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13526852,
+    "gn:latitude":49.25151,
+    "gn:longitude":13.26728,
+    "gn:modification_date":"2025-09-25",
+    "gn:name":"Ch\u0159epice",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682433 (Plze\u0148sk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13526852: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13526852"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016282,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Ch\u0159epice",
     "wof:parent_id":85682433,
     "wof:placetype":"locality",

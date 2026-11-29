@@ -9,6 +9,19 @@
     "geom:bbox":"12.87953,49.44869,12.87953,49.44869",
     "geom:latitude":49.44869,
     "geom:longitude":12.87953,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"0321",
+    "gn:asciiname":"Rejkovice",
+    "gn:country_code":"CZ",
+    "gn:dem":473,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13100150,
+    "gn:latitude":49.44869,
+    "gn:longitude":12.87953,
+    "gn:modification_date":"2024-09-19",
+    "gn:name":"Rejkovice",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682433 (Plze\u0148sk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13100150: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13100150"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016225,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Rejkovice",
     "wof:parent_id":85682433,
     "wof:placetype":"locality",

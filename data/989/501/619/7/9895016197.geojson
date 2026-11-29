@@ -9,6 +9,19 @@
     "geom:bbox":"14.42821,50.09231,14.42821,50.09231",
     "geom:latitude":50.09231,
     "geom:longitude":14.42821,
+    "gn:admin1_code":"52",
+    "gn:admin2_code":"8378769",
+    "gn:asciiname":"Praha-Nove Mesto",
+    "gn:country_code":"CZ",
+    "gn:dem":196,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11839017,
+    "gn:latitude":50.09231,
+    "gn:longitude":14.42821,
+    "gn:modification_date":"2022-03-02",
+    "gn:name":"Praha-Nov\u00e9 M\u011bsto",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682437 (Hlavn\u00ed m\u011bsto Praha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11839017: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11839017"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016197,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Praha-Nov\u00e9 M\u011bsto",
     "wof:parent_id":85682437,
     "wof:placetype":"locality",

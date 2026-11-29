@@ -9,6 +9,19 @@
     "geom:bbox":"16.35698,50.50894,16.35698,50.50894",
     "geom:latitude":50.50894,
     "geom:longitude":16.35698,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"0523",
+    "gn:asciiname":"Studena Voda",
+    "gn:country_code":"CZ",
+    "gn:dem":421,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11978694,
+    "gn:latitude":50.50894,
+    "gn:longitude":16.35698,
+    "gn:modification_date":"2018-11-15",
+    "gn:name":"Studen\u00e1 Voda",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682465 (Kr\u00e1lov\u00e9hradeck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11978694: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11978694"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016204,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Studen\u00e1 Voda",
     "wof:parent_id":85682465,
     "wof:placetype":"locality",

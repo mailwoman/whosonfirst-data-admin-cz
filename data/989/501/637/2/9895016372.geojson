@@ -9,7 +9,21 @@
     "geom:bbox":"15.73509,50.41173,15.73509,50.41173",
     "geom:latitude":50.41173,
     "geom:longitude":15.73509,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"0525",
+    "gn:asciiname":"Zabrezi-Recice",
+    "gn:country_code":"CZ",
+    "gn:dem":437,
+    "gn:elevation":414,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13631708,
+    "gn:latitude":50.41173,
+    "gn:longitude":15.73509,
+    "gn:modification_date":"2026-05-05",
+    "gn:name":"Z\u00e1b\u0159ez\u00ed-\u0158e\u010dice",
     "gn:population":146,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF region 85682465 (Kr\u00e1lov\u00e9hradeck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13631708: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13631708"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +73,7 @@
         }
     ],
     "wof:id":9895016372,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Z\u00e1b\u0159ez\u00ed-\u0158e\u010dice",
     "wof:parent_id":85682465,
     "wof:placetype":"locality",

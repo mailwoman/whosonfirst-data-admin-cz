@@ -9,6 +9,19 @@
     "geom:bbox":"13.30478,49.3967,13.30478,49.3967",
     "geom:latitude":49.3967,
     "geom:longitude":13.30478,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"0322",
+    "gn:asciiname":"Klatovy V",
+    "gn:country_code":"CZ",
+    "gn:dem":434,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13100147,
+    "gn:latitude":49.3967,
+    "gn:longitude":13.30478,
+    "gn:modification_date":"2024-09-19",
+    "gn:name":"Klatovy V",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682433 (Plze\u0148sk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13100147: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13100147"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016224,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Klatovy V",
     "wof:parent_id":85682433,
     "wof:placetype":"locality",

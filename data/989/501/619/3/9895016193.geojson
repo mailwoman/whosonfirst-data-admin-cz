@@ -9,6 +9,19 @@
     "geom:bbox":"15.76621,49.69955,15.76621,49.69955",
     "geom:latitude":49.69955,
     "geom:longitude":15.76621,
+    "gn:admin1_code":"80",
+    "gn:admin2_code":"0631",
+    "gn:asciiname":"Sobinov",
+    "gn:country_code":"CZ",
+    "gn:dem":564,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11809567,
+    "gn:latitude":49.69955,
+    "gn:longitude":15.76621,
+    "gn:modification_date":"2020-02-04",
+    "gn:name":"Sobinov",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682429 (Vyso\u010dina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11809567: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11809567"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016193,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Sobinov",
     "wof:parent_id":85682429,
     "wof:placetype":"locality",

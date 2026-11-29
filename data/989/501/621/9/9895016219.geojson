@@ -9,6 +9,20 @@
     "geom:bbox":"17.97208,49.43226,17.97208,49.43226",
     "geom:latitude":49.43226,
     "geom:longitude":17.97208,
+    "gn:admin1_code":"90",
+    "gn:admin2_code":"0723",
+    "gn:asciiname":"Podlesi Potoky",
+    "gn:country_code":"CZ",
+    "gn:dem":463,
+    "gn:elevation":338,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12748142,
+    "gn:latitude":49.43226,
+    "gn:longitude":17.97208,
+    "gn:modification_date":"2024-03-14",
+    "gn:name":"Podles\u00ed Potoky",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682419 (Zl\u00ednsk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12748142: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12748142"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +72,7 @@
         }
     ],
     "wof:id":9895016219,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Podles\u00ed Potoky",
     "wof:parent_id":85682419,
     "wof:placetype":"locality",

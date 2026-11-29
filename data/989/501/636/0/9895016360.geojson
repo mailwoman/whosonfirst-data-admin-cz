@@ -9,7 +9,21 @@
     "geom:bbox":"16.53325,49.60147,16.53325,49.60147",
     "geom:latitude":49.60147,
     "geom:longitude":16.53325,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"0533",
+    "gn:asciiname":"Rozhrani",
+    "gn:country_code":"CZ",
+    "gn:dem":418,
+    "gn:elevation":372,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13591740,
+    "gn:latitude":49.60147,
+    "gn:longitude":16.53325,
+    "gn:modification_date":"2026-03-09",
+    "gn:name":"Rozhran\u00ed",
     "gn:population":307,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF region 85682443 (Pardubick\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13591740: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13591740"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +73,7 @@
         }
     ],
     "wof:id":9895016360,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Rozhran\u00ed",
     "wof:parent_id":85682443,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"14.38093,49.36877,14.38093,49.36877",
     "geom:latitude":49.36877,
     "geom:longitude":14.38093,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"0314",
+    "gn:asciiname":"Bernartice u Milevska",
+    "gn:country_code":"CZ",
+    "gn:dem":462,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12122710,
+    "gn:latitude":49.36877,
+    "gn:longitude":14.38093,
+    "gn:modification_date":"2020-01-21",
+    "gn:name":"Bernartice u Milevska",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682415 (Jiho\u010desk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12122710: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12122710"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016211,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Bernartice u Milevska",
     "wof:parent_id":85682415,
     "wof:placetype":"locality",

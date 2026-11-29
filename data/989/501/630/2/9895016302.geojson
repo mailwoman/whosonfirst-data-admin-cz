@@ -9,7 +9,20 @@
     "geom:bbox":"17.25357,49.53622,17.25357,49.53622",
     "geom:latitude":49.53622,
     "geom:longitude":17.25357,
+    "gn:admin1_code":"84",
+    "gn:admin2_code":"0712",
+    "gn:asciiname":"Kozusany-Tazaly",
+    "gn:country_code":"CZ",
+    "gn:dem":241,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562340,
+    "gn:latitude":49.53622,
+    "gn:longitude":17.25357,
+    "gn:modification_date":"2026-01-22",
+    "gn:name":"Ko\u017eu\u0161any-T\u00e1\u017ealy",
     "gn:population":870,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682455 (Olomouck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562340: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562340"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895016302,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Ko\u017eu\u0161any-T\u00e1\u017ealy",
     "wof:parent_id":85682455,
     "wof:placetype":"locality",

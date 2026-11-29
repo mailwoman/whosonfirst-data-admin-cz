@@ -9,7 +9,21 @@
     "geom:bbox":"16.79221,49.84864,16.79221,49.84864",
     "geom:latitude":49.84864,
     "geom:longitude":16.79221,
+    "gn:admin1_code":"84",
+    "gn:admin2_code":"0715",
+    "gn:asciiname":"Hyncina",
+    "gn:country_code":"CZ",
+    "gn:dem":548,
+    "gn:elevation":545,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13580008,
+    "gn:latitude":49.84864,
+    "gn:longitude":16.79221,
+    "gn:modification_date":"2026-04-24",
+    "gn:name":"Hyn\u010dina",
     "gn:population":199,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF region 85682455 (Olomouck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13580008: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13580008"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +73,7 @@
         }
     ],
     "wof:id":9895016342,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Hyn\u010dina",
     "wof:parent_id":85682455,
     "wof:placetype":"locality",

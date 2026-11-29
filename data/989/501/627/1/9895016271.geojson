@@ -9,6 +9,19 @@
     "geom:bbox":"12.37237,50.02942,12.37237,50.02942",
     "geom:latitude":50.02942,
     "geom:longitude":12.37237,
+    "gn:admin1_code":"81",
+    "gn:admin2_code":"0411",
+    "gn:asciiname":"Slapany",
+    "gn:country_code":"CZ",
+    "gn:dem":494,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13526756,
+    "gn:latitude":50.02942,
+    "gn:longitude":12.37237,
+    "gn:modification_date":"2025-09-21",
+    "gn:name":"Slapany",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682447 (Karlovarsk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13526756: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13526756"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016271,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Slapany",
     "wof:parent_id":85682447,
     "wof:placetype":"locality",

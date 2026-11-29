@@ -9,7 +9,21 @@
     "geom:bbox":"16.01509,50.46472,16.01509,50.46472",
     "geom:latitude":50.46472,
     "geom:longitude":16.01509,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"0523",
+    "gn:asciiname":"Mecov",
+    "gn:country_code":"CZ",
+    "gn:dem":444,
+    "gn:elevation":450,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11962138,
+    "gn:latitude":50.46472,
+    "gn:longitude":16.01509,
+    "gn:modification_date":"2018-10-18",
+    "gn:name":"Me\u010dov",
     "gn:population":14,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF region 85682465 (Kr\u00e1lov\u00e9hradeck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11962138: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11962138"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +73,7 @@
         }
     ],
     "wof:id":9895016198,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Me\u010dov",
     "wof:parent_id":85682465,
     "wof:placetype":"locality",

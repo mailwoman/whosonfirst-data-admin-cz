@@ -9,6 +9,19 @@
     "geom:bbox":"16.71057,49.91099,16.71057,49.91099",
     "geom:latitude":49.91099,
     "geom:longitude":16.71057,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"0534",
+    "gn:asciiname":"Strazna",
+    "gn:country_code":"CZ",
+    "gn:dem":586,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":13526810,
+    "gn:latitude":49.91099,
+    "gn:longitude":16.71057,
+    "gn:modification_date":"2025-09-27",
+    "gn:name":"Str\u00e1\u017en\u00e1",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682443 (Pardubick\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13526810: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13526810"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016276,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Str\u00e1\u017en\u00e1",
     "wof:parent_id":85682443,
     "wof:placetype":"locality",

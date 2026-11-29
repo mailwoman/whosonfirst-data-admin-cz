@@ -9,6 +9,20 @@
     "geom:bbox":"14.13547,50.52631,14.13547,50.52631",
     "geom:latitude":50.52631,
     "geom:longitude":14.13547,
+    "gn:admin1_code":"89",
+    "gn:admin2_code":"0423",
+    "gn:asciiname":"Zeletice",
+    "gn:country_code":"CZ",
+    "gn:dem":129,
+    "gn:elevation":150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13100143,
+    "gn:latitude":50.52631,
+    "gn:longitude":14.13547,
+    "gn:modification_date":"2024-09-19",
+    "gn:name":"\u017deletice",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682469 (\u00dasteck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13100143: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13100143"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +72,7 @@
         }
     ],
     "wof:id":9895016222,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"\u017deletice",
     "wof:parent_id":85682469,
     "wof:placetype":"locality",

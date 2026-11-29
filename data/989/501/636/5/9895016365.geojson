@@ -9,7 +9,21 @@
     "geom:bbox":"14.35988,48.93319,14.35988,48.93319",
     "geom:latitude":48.93319,
     "geom:longitude":14.35988,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"0311",
+    "gn:asciiname":"Hradce",
+    "gn:country_code":"CZ",
+    "gn:dem":504,
+    "gn:elevation":494,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13592060,
+    "gn:latitude":48.93319,
+    "gn:longitude":14.35988,
+    "gn:modification_date":"2026-03-11",
+    "gn:name":"Hradce",
     "gn:population":112,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF region 85682415 (Jiho\u010desk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13592060: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13592060"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +73,7 @@
         }
     ],
     "wof:id":9895016365,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Hradce",
     "wof:parent_id":85682415,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"14.10153,50.04954,14.10153,50.04954",
     "geom:latitude":50.04954,
     "geom:longitude":14.10153,
+    "gn:admin1_code":"88",
+    "gn:admin2_code":"0203",
+    "gn:asciiname":"Dedkuv Mlyn",
+    "gn:country_code":"CZ",
+    "gn:dem":331,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12035691,
+    "gn:latitude":50.04954,
+    "gn:longitude":14.10153,
+    "gn:modification_date":"2019-03-17",
+    "gn:name":"D\u011bdk\u016fv Ml\u00fdn",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682461 (St\u0159edo\u010desk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12035691: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12035691"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016206,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"D\u011bdk\u016fv Ml\u00fdn",
     "wof:parent_id":85682461,
     "wof:placetype":"locality",

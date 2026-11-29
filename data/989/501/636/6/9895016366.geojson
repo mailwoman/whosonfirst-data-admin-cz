@@ -9,7 +9,21 @@
     "geom:bbox":"16.31624,49.57892,16.31624,49.57892",
     "geom:latitude":49.57892,
     "geom:longitude":16.31624,
+    "gn:admin1_code":"80",
+    "gn:admin2_code":"0635",
+    "gn:asciiname":"Chlum-Korouhvice",
+    "gn:country_code":"CZ",
+    "gn:dem":546,
+    "gn:elevation":533,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13608144,
+    "gn:latitude":49.57892,
+    "gn:longitude":16.31624,
+    "gn:modification_date":"2026-04-04",
+    "gn:name":"Chlum-Korouhvice",
     "gn:population":39,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF region 85682429 (Vyso\u010dina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13608144: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13608144"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +73,7 @@
         }
     ],
     "wof:id":9895016366,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Chlum-Korouhvice",
     "wof:parent_id":85682429,
     "wof:placetype":"locality",

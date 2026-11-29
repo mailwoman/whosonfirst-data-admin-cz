@@ -9,7 +9,21 @@
     "geom:bbox":"14.53262,49.57268,14.53262,49.57268",
     "geom:latitude":49.57268,
     "geom:longitude":14.53262,
+    "gn:admin1_code":"88",
+    "gn:admin2_code":"020B",
+    "gn:asciiname":"Sedlec-Prcice",
+    "gn:country_code":"CZ",
+    "gn:dem":394,
+    "gn:elevation":407,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13609634,
+    "gn:latitude":49.57268,
+    "gn:longitude":14.53262,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Sedlec-Pr\u010dice",
     "gn:population":2979,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF region 85682461 (St\u0159edo\u010desk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13609634: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13609634"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +73,7 @@
         }
     ],
     "wof:id":9895016367,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Sedlec-Pr\u010dice",
     "wof:parent_id":85682461,
     "wof:placetype":"locality",

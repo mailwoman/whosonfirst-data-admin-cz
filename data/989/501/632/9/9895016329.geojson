@@ -9,7 +9,20 @@
     "geom:bbox":"15.60591,49.90491,15.60591,49.90491",
     "geom:latitude":49.90491,
     "geom:longitude":15.60591,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"0531",
+    "gn:asciiname":"Micov-Susice",
+    "gn:country_code":"CZ",
+    "gn:dem":520,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562490,
+    "gn:latitude":49.90491,
+    "gn:longitude":15.60591,
+    "gn:modification_date":"2026-01-23",
+    "gn:name":"M\u00ed\u010dov-Su\u0161ice",
     "gn:population":267,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682443 (Pardubick\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562490: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562490"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895016329,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"M\u00ed\u010dov-Su\u0161ice",
     "wof:parent_id":85682443,
     "wof:placetype":"locality",

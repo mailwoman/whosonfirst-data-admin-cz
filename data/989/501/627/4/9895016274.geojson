@@ -9,6 +9,19 @@
     "geom:bbox":"12.61082,49.54283,12.61082,49.54283",
     "geom:latitude":49.54283,
     "geom:longitude":12.61082,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"0321",
+    "gn:asciiname":"Ples",
+    "gn:country_code":"CZ",
+    "gn:dem":764,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13526794,
+    "gn:latitude":49.54283,
+    "gn:longitude":12.61082,
+    "gn:modification_date":"2025-09-25",
+    "gn:name":"Ple\u0161",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682433 (Plze\u0148sk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13526794: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13526794"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016274,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Ple\u0161",
     "wof:parent_id":85682433,
     "wof:placetype":"locality",

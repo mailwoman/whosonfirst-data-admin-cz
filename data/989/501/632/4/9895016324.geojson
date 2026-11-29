@@ -9,7 +9,20 @@
     "geom:bbox":"16.2569,49.95225,16.2569,49.95225",
     "geom:latitude":49.95225,
     "geom:longitude":16.2569,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"0534",
+    "gn:asciiname":"Vracovice-Orlov",
+    "gn:country_code":"CZ",
+    "gn:dem":337,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562484,
+    "gn:latitude":49.95225,
+    "gn:longitude":16.2569,
+    "gn:modification_date":"2026-01-23",
+    "gn:name":"Vra\u010dovice-Orlov",
     "gn:population":171,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682443 (Pardubick\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562484: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562484"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895016324,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Vra\u010dovice-Orlov",
     "wof:parent_id":85682443,
     "wof:placetype":"locality",

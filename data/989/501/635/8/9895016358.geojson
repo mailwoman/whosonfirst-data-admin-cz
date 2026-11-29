@@ -9,7 +9,20 @@
     "geom:bbox":"17.19652,49.01306,17.19652,49.01306",
     "geom:latitude":49.01306,
     "geom:longitude":17.19652,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"0645",
+    "gn:asciiname":"Zadovice",
+    "gn:country_code":"CZ",
+    "gn:dem":197,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13580538,
+    "gn:latitude":49.01306,
+    "gn:longitude":17.19652,
+    "gn:modification_date":"2026-02-06",
+    "gn:name":"\u017d\u00e1dovice",
     "gn:population":720,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682423 (Jihomoravsk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13580538: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13580538"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895016358,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"\u017d\u00e1dovice",
     "wof:parent_id":85682423,
     "wof:placetype":"locality",

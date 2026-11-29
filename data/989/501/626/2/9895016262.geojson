@@ -9,6 +9,19 @@
     "geom:bbox":"15.65196,50.70853,15.65196,50.70853",
     "geom:latitude":50.70853,
     "geom:longitude":15.65196,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"0525",
+    "gn:asciiname":"Klinove Boudy",
+    "gn:country_code":"CZ",
+    "gn:dem":1336,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13494440,
+    "gn:latitude":50.70853,
+    "gn:longitude":15.65196,
+    "gn:modification_date":"2025-07-31",
+    "gn:name":"Kl\u00ednov\u00e9 Boudy",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682465 (Kr\u00e1lov\u00e9hradeck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13494440: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13494440"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016262,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Kl\u00ednov\u00e9 Boudy",
     "wof:parent_id":85682465,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"16.66773,49.6863,16.66773,49.6863",
     "geom:latitude":49.6863,
     "geom:longitude":16.66773,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"0533",
+    "gn:asciiname":"Predni Arnostov",
+    "gn:country_code":"CZ",
+    "gn:dem":466,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13526836,
+    "gn:latitude":49.6863,
+    "gn:longitude":16.66773,
+    "gn:modification_date":"2025-09-25",
+    "gn:name":"P\u0159edni Arno\u0161tov",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682443 (Pardubick\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13526836: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13526836"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016277,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"P\u0159edni Arno\u0161tov",
     "wof:parent_id":85682443,
     "wof:placetype":"locality",
