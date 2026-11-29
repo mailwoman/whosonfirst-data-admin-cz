@@ -9,6 +9,19 @@
     "geom:bbox":"17.84214,49.549,17.84214,49.549",
     "geom:latitude":49.549,
     "geom:longitude":17.84214,
+    "gn:admin1_code":"84",
+    "gn:admin2_code":"0714",
+    "gn:asciiname":"Hranicke Loucky",
+    "gn:country_code":"CZ",
+    "gn:dem":338,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13526841,
+    "gn:latitude":49.549,
+    "gn:longitude":17.84214,
+    "gn:modification_date":"2025-09-25",
+    "gn:name":"Hranick\u00e9 Lou\u010dky",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682455 (Olomouck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13526841: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13526841"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016279,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Hranick\u00e9 Lou\u010dky",
     "wof:parent_id":85682455,
     "wof:placetype":"locality",

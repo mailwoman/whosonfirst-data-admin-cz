@@ -9,7 +9,20 @@
     "geom:bbox":"14.64742,48.67199,14.64742,48.67199",
     "geom:latitude":48.67199,
     "geom:longitude":14.64742,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"0312",
+    "gn:asciiname":"Pohorska Ves",
+    "gn:country_code":"CZ",
+    "gn:dem":807,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562347,
+    "gn:latitude":48.67199,
+    "gn:longitude":14.64742,
+    "gn:modification_date":"2026-01-29",
+    "gn:name":"Pohorsk\u00e1 Ves",
     "gn:population":231,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682415 (Jiho\u010desk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562347: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562347"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895016306,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Pohorsk\u00e1 Ves",
     "wof:parent_id":85682415,
     "wof:placetype":"locality",

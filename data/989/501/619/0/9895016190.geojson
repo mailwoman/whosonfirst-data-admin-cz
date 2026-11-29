@@ -9,6 +9,19 @@
     "geom:bbox":"14.55838,49.79412,14.55838,49.79412",
     "geom:latitude":49.79412,
     "geom:longitude":14.55838,
+    "gn:admin1_code":"88",
+    "gn:admin2_code":"0201",
+    "gn:asciiname":"Benice",
+    "gn:country_code":"CZ",
+    "gn:dem":330,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3079496,
+    "gn:latitude":49.79412,
+    "gn:longitude":14.55838,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Benice",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682461 (St\u0159edo\u010desk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3079496: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3079496"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016190,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Benice",
     "wof:parent_id":85682461,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"15.94189,50.50435,15.94189,50.50435",
     "geom:latitude":50.50435,
     "geom:longitude":15.94189,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"0525",
+    "gn:asciiname":"Studenec",
+    "gn:country_code":"CZ",
+    "gn:dem":488,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3064812,
+    "gn:latitude":50.50435,
+    "gn:longitude":15.94189,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Studenec",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682465 (Kr\u00e1lov\u00e9hradeck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3064812: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3064812"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016169,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Studenec",
     "wof:parent_id":85682465,
     "wof:placetype":"locality",

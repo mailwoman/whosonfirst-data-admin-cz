@@ -9,7 +9,21 @@
     "geom:bbox":"14.06113,49.50103,14.06113,49.50103",
     "geom:latitude":49.50103,
     "geom:longitude":14.06113,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"0314",
+    "gn:asciiname":"Nerestce",
+    "gn:country_code":"CZ",
+    "gn:dem":443,
+    "gn:elevation":435,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13645250,
+    "gn:latitude":49.50103,
+    "gn:longitude":14.06113,
+    "gn:modification_date":"2026-05-14",
+    "gn:name":"Nerestce",
     "gn:population":105,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF region 85682415 (Jiho\u010desk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13645250: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13645250"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +73,7 @@
         }
     ],
     "wof:id":9895016374,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Nerestce",
     "wof:parent_id":85682415,
     "wof:placetype":"locality",

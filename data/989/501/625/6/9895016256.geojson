@@ -9,6 +9,19 @@
     "geom:bbox":"15.02259,50.75878,15.02259,50.75878",
     "geom:latitude":50.75878,
     "geom:longitude":15.02259,
+    "gn:admin1_code":"83",
+    "gn:admin2_code":"0513",
+    "gn:asciiname":"Dolni Sucha",
+    "gn:country_code":"CZ",
+    "gn:dem":383,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13494341,
+    "gn:latitude":50.75878,
+    "gn:longitude":15.02259,
+    "gn:modification_date":"2025-07-28",
+    "gn:name":"Doln\u00ed Such\u00e1",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682473 (Libereck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13494341: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13494341"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016256,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Doln\u00ed Such\u00e1",
     "wof:parent_id":85682473,
     "wof:placetype":"locality",

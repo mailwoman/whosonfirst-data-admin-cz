@@ -9,6 +9,20 @@
     "geom:bbox":"14.29658,50.10391,14.29658,50.10391",
     "geom:latitude":50.10391,
     "geom:longitude":14.29658,
+    "gn:admin1_code":"52",
+    "gn:admin2_code":"8378774",
+    "gn:asciiname":"Na Padesatniku",
+    "gn:country_code":"CZ",
+    "gn:dem":335,
+    "gn:elevation":355,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13192355,
+    "gn:latitude":50.10391,
+    "gn:longitude":14.29658,
+    "gn:modification_date":"2025-01-27",
+    "gn:name":"Na Pades\u00e1tn\u00edku",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682437 (Hlavn\u00ed m\u011bsto Praha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13192355: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13192355"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +72,7 @@
         }
     ],
     "wof:id":9895016247,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Na Pades\u00e1tn\u00edku",
     "wof:parent_id":85682437,
     "wof:placetype":"locality",

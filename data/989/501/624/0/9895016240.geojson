@@ -9,6 +9,20 @@
     "geom:bbox":"14.41243,50.60732,14.41243,50.60732",
     "geom:latitude":50.60732,
     "geom:longitude":14.41243,
+    "gn:admin1_code":"83",
+    "gn:admin2_code":"0511",
+    "gn:asciiname":"Stranne",
+    "gn:country_code":"CZ",
+    "gn:dem":343,
+    "gn:elevation":335,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118646,
+    "gn:latitude":50.60732,
+    "gn:longitude":14.41243,
+    "gn:modification_date":"2024-10-29",
+    "gn:name":"Strann\u00e9",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682473 (Libereck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118646: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118646"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +72,7 @@
         }
     ],
     "wof:id":9895016240,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Strann\u00e9",
     "wof:parent_id":85682473,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"15.40822,49.87922,15.40822,49.87922",
     "geom:latitude":49.87922,
     "geom:longitude":15.40822,
+    "gn:admin1_code":"88",
+    "gn:admin2_code":"0205",
+    "gn:asciiname":"Dubi",
+    "gn:country_code":"CZ",
+    "gn:dem":257,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13117771,
+    "gn:latitude":49.87922,
+    "gn:longitude":15.40822,
+    "gn:modification_date":"2024-10-14",
+    "gn:name":"Dub\u00ed",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682461 (St\u0159edo\u010desk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13117771: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13117771"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016235,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Dub\u00ed",
     "wof:parent_id":85682461,
     "wof:placetype":"locality",

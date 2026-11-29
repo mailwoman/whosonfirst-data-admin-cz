@@ -9,6 +9,19 @@
     "geom:bbox":"16.33533,50.58651,16.33533,50.58651",
     "geom:latitude":50.58651,
     "geom:longitude":16.33533,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"0523",
+    "gn:asciiname":"Porici",
+    "gn:country_code":"CZ",
+    "gn:dem":393,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11978692,
+    "gn:latitude":50.58651,
+    "gn:longitude":16.33533,
+    "gn:modification_date":"2018-11-15",
+    "gn:name":"Po\u0159\u00ed\u010d\u00ed",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682465 (Kr\u00e1lov\u00e9hradeck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11978692: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11978692"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016203,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Po\u0159\u00ed\u010d\u00ed",
     "wof:parent_id":85682465,
     "wof:placetype":"locality",

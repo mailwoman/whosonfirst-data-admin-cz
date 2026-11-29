@@ -9,6 +9,19 @@
     "geom:bbox":"16.33253,50.57999,16.33253,50.57999",
     "geom:latitude":50.57999,
     "geom:longitude":16.33253,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"0523",
+    "gn:asciiname":"Nove Mesto",
+    "gn:country_code":"CZ",
+    "gn:dem":400,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11978690,
+    "gn:latitude":50.57999,
+    "gn:longitude":16.33253,
+    "gn:modification_date":"2018-11-15",
+    "gn:name":"Nov\u00e9 M\u011bsto",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682465 (Kr\u00e1lov\u00e9hradeck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11978690: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11978690"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016202,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Nov\u00e9 M\u011bsto",
     "wof:parent_id":85682465,
     "wof:placetype":"locality",

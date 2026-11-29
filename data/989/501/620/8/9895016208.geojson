@@ -9,7 +9,21 @@
     "geom:bbox":"15.80937,50.1043,15.80937,50.1043",
     "geom:latitude":50.1043,
     "geom:longitude":15.80937,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"0532",
+    "gn:asciiname":"Dritec",
+    "gn:country_code":"CZ",
+    "gn:dem":223,
+    "gn:elevation":225,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12041522,
+    "gn:latitude":50.1043,
+    "gn:longitude":15.80937,
+    "gn:modification_date":"2020-01-21",
+    "gn:name":"D\u0159\u00edte\u010d",
     "gn:population":458,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF region 85682443 (Pardubick\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12041522: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12041522"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +73,7 @@
         }
     ],
     "wof:id":9895016208,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"D\u0159\u00edte\u010d",
     "wof:parent_id":85682443,
     "wof:placetype":"locality",

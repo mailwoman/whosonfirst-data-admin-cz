@@ -9,6 +9,19 @@
     "geom:bbox":"15.35551,50.76443,15.35551,50.76443",
     "geom:latitude":50.76443,
     "geom:longitude":15.35551,
+    "gn:admin1_code":"83",
+    "gn:admin2_code":"0512",
+    "gn:asciiname":"Gruenthal",
+    "gn:country_code":"CZ",
+    "gn:dem":784,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13494434,
+    "gn:latitude":50.76443,
+    "gn:longitude":15.35551,
+    "gn:modification_date":"2025-07-31",
+    "gn:name":"Gr\u00fcnthal",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682473 (Libereck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13494434: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13494434"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016258,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Gr\u00fcnthal",
     "wof:parent_id":85682473,
     "wof:placetype":"locality",

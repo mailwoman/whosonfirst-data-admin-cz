@@ -9,6 +9,19 @@
     "geom:bbox":"16.57957,50.12381,16.57957,50.12381",
     "geom:latitude":50.12381,
     "geom:longitude":16.57957,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"0534",
+    "gn:asciiname":"Jedlina",
+    "gn:country_code":"CZ",
+    "gn:dem":648,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11978680,
+    "gn:latitude":50.12381,
+    "gn:longitude":16.57957,
+    "gn:modification_date":"2018-11-14",
+    "gn:name":"Jedlina",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682443 (Pardubick\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11978680: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11978680"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016200,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Jedlina",
     "wof:parent_id":85682443,
     "wof:placetype":"locality",

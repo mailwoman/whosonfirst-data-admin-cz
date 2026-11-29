@@ -9,6 +9,19 @@
     "geom:bbox":"14.79559,48.74705,14.79559,48.74705",
     "geom:latitude":48.74705,
     "geom:longitude":14.79559,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"0311",
+    "gn:asciiname":"Jedlice",
+    "gn:country_code":"CZ",
+    "gn:dem":656,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13526921,
+    "gn:latitude":48.74705,
+    "gn:longitude":14.79559,
+    "gn:modification_date":"2025-09-28",
+    "gn:name":"Jedlice",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682415 (Jiho\u010desk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13526921: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13526921"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016295,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Jedlice",
     "wof:parent_id":85682415,
     "wof:placetype":"locality",

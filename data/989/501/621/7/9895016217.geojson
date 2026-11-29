@@ -9,6 +9,19 @@
     "geom:bbox":"17.88528,49.71187,17.88528,49.71187",
     "geom:latitude":49.71187,
     "geom:longitude":17.88528,
+    "gn:admin1_code":"85",
+    "gn:admin2_code":"0804",
+    "gn:asciiname":"Gerlsdorf",
+    "gn:country_code":"CZ",
+    "gn:dem":295,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12188678,
+    "gn:latitude":49.71187,
+    "gn:longitude":17.88528,
+    "gn:modification_date":"2020-09-27",
+    "gn:name":"Gerlsdorf",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682451 (Moravskoslezsk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12188678: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12188678"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016217,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Gerlsdorf",
     "wof:parent_id":85682451,
     "wof:placetype":"locality",

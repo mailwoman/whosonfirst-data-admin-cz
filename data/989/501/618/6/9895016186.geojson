@@ -9,7 +9,20 @@
     "geom:bbox":"17.06667,49.46667,17.06667,49.46667",
     "geom:latitude":49.46667,
     "geom:longitude":17.06667,
+    "gn:admin1_code":"84",
+    "gn:admin2_code":"0713",
+    "gn:asciiname":"Domamyslice",
+    "gn:country_code":"CZ",
+    "gn:dem":244,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3076607,
+    "gn:latitude":49.46667,
+    "gn:longitude":17.06667,
+    "gn:modification_date":"2026-02-22",
+    "gn:name":"Domamyslice",
     "gn:population":1089,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682455 (Olomouck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3076607: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3076607"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895016186,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Domamyslice",
     "wof:parent_id":85682455,
     "wof:placetype":"locality",

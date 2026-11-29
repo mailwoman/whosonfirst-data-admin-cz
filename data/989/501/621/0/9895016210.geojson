@@ -9,6 +9,19 @@
     "geom:bbox":"15.23002,49.02632,15.23002,49.02632",
     "geom:latitude":49.02632,
     "geom:longitude":15.23002,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"0313",
+    "gn:asciiname":"Landstejn",
+    "gn:country_code":"CZ",
+    "gn:dem":629,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12122703,
+    "gn:latitude":49.02632,
+    "gn:longitude":15.23002,
+    "gn:modification_date":"2020-01-21",
+    "gn:name":"Land\u0161tejn",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682415 (Jiho\u010desk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12122703: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12122703"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016210,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Land\u0161tejn",
     "wof:parent_id":85682415,
     "wof:placetype":"locality",

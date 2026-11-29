@@ -9,7 +9,20 @@
     "geom:bbox":"17.12146,49.36742,17.12146,49.36742",
     "geom:latitude":49.36742,
     "geom:longitude":17.12146,
+    "gn:admin1_code":"84",
+    "gn:admin2_code":"0713",
+    "gn:asciiname":"Hradcany-Koberice",
+    "gn:country_code":"CZ",
+    "gn:dem":270,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562473,
+    "gn:latitude":49.36742,
+    "gn:longitude":17.12146,
+    "gn:modification_date":"2026-01-22",
+    "gn:name":"Hrad\u010dany-Kobe\u0159ice",
     "gn:population":398,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682455 (Olomouck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562473: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562473"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895016315,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Hrad\u010dany-Kobe\u0159ice",
     "wof:parent_id":85682455,
     "wof:placetype":"locality",

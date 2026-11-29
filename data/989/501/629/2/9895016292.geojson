@@ -9,6 +9,19 @@
     "geom:bbox":"15.16421,48.97272,15.16421,48.97272",
     "geom:latitude":48.97272,
     "geom:longitude":15.16421,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"0313",
+    "gn:asciiname":"Stare Hute",
+    "gn:country_code":"CZ",
+    "gn:dem":621,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13526910,
+    "gn:latitude":48.97272,
+    "gn:longitude":15.16421,
+    "gn:modification_date":"2025-09-27",
+    "gn:name":"Star\u00e9 Hut\u011b",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682415 (Jiho\u010desk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13526910: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13526910"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016292,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Star\u00e9 Hut\u011b",
     "wof:parent_id":85682415,
     "wof:placetype":"locality",

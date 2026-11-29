@@ -9,6 +9,19 @@
     "geom:bbox":"14.48436,49.53908,14.48436,49.53908",
     "geom:latitude":49.53908,
     "geom:longitude":14.48436,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"0317",
+    "gn:asciiname":"Chlistov",
+    "gn:country_code":"CZ",
+    "gn:dem":668,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3077818,
+    "gn:latitude":49.53908,
+    "gn:longitude":14.48436,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Chl\u00edstov",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682415 (Jiho\u010desk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3077818: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3077818"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016187,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Chl\u00edstov",
     "wof:parent_id":85682415,
     "wof:placetype":"locality",

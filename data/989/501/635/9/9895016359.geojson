@@ -9,7 +9,21 @@
     "geom:bbox":"15.89788,49.56618,15.89788,49.56618",
     "geom:latitude":49.56618,
     "geom:longitude":15.89788,
+    "gn:admin1_code":"80",
+    "gn:admin2_code":"0635",
+    "gn:asciiname":"Hamry nad Sazavou",
+    "gn:country_code":"CZ",
+    "gn:dem":550,
+    "gn:elevation":554,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13589520,
+    "gn:latitude":49.56618,
+    "gn:longitude":15.89788,
+    "gn:modification_date":"2026-02-25",
+    "gn:name":"Hamry nad S\u00e1zavou",
     "gn:population":1587,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF region 85682429 (Vyso\u010dina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13589520: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13589520"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +73,7 @@
         }
     ],
     "wof:id":9895016359,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Hamry nad S\u00e1zavou",
     "wof:parent_id":85682429,
     "wof:placetype":"locality",

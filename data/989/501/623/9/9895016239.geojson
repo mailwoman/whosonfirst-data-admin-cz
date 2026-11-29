@@ -9,6 +9,20 @@
     "geom:bbox":"14.61701,49.56419,14.61701,49.56419",
     "geom:latitude":49.56419,
     "geom:longitude":14.61701,
+    "gn:admin1_code":"88",
+    "gn:admin2_code":"0201",
+    "gn:asciiname":"Dolni Nove Dvory",
+    "gn:country_code":"CZ",
+    "gn:dem":591,
+    "gn:elevation":535,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118208,
+    "gn:latitude":49.56419,
+    "gn:longitude":14.61701,
+    "gn:modification_date":"2024-10-23",
+    "gn:name":"Doln\u00ed Nov\u00e9 Dvory",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682461 (St\u0159edo\u010desk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118208: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118208"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +72,7 @@
         }
     ],
     "wof:id":9895016239,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Doln\u00ed Nov\u00e9 Dvory",
     "wof:parent_id":85682461,
     "wof:placetype":"locality",

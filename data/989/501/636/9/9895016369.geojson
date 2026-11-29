@@ -9,7 +9,21 @@
     "geom:bbox":"15.60261,50.3478,15.60261,50.3478",
     "geom:latitude":50.3478,
     "geom:longitude":15.60261,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"0522",
+    "gn:asciiname":"Dobra Voda u Horic",
+    "gn:country_code":"CZ",
+    "gn:dem":273,
+    "gn:elevation":274,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13631666,
+    "gn:latitude":50.3478,
+    "gn:longitude":15.60261,
+    "gn:modification_date":"2026-05-03",
+    "gn:name":"Dobr\u00e1 Voda u Ho\u0159ic",
     "gn:population":610,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF region 85682465 (Kr\u00e1lov\u00e9hradeck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13631666: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13631666"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +73,7 @@
         }
     ],
     "wof:id":9895016369,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Dobr\u00e1 Voda u Ho\u0159ic",
     "wof:parent_id":85682465,
     "wof:placetype":"locality",

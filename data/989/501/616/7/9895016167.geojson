@@ -9,6 +9,19 @@
     "geom:bbox":"14.98132,50.55471,14.98132,50.55471",
     "geom:latitude":50.55471,
     "geom:longitude":14.98132,
+    "gn:admin1_code":"88",
+    "gn:admin2_code":"0207",
+    "gn:asciiname":"Sychrov",
+    "gn:country_code":"CZ",
+    "gn:dem":289,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3064400,
+    "gn:latitude":50.55471,
+    "gn:longitude":14.98132,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Sychrov",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682461 (St\u0159edo\u010desk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3064400: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3064400"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016167,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Sychrov",
     "wof:parent_id":85682461,
     "wof:placetype":"locality",

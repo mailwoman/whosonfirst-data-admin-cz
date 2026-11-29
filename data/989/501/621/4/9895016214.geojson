@@ -9,6 +9,19 @@
     "geom:bbox":"14.31137,48.80126,14.31137,48.80126",
     "geom:latitude":48.80126,
     "geom:longitude":14.31137,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"0312",
+    "gn:asciiname":"Plesivec",
+    "gn:country_code":"CZ",
+    "gn:dem":512,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12122871,
+    "gn:latitude":48.80126,
+    "gn:longitude":14.31137,
+    "gn:modification_date":"2020-01-22",
+    "gn:name":"Ple\u0161ivec",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682415 (Jiho\u010desk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12122871: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12122871"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016214,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Ple\u0161ivec",
     "wof:parent_id":85682415,
     "wof:placetype":"locality",

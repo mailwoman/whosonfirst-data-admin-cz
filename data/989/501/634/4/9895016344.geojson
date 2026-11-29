@@ -9,7 +9,20 @@
     "geom:bbox":"16.30559,48.8048,16.30559,48.8048",
     "geom:latitude":48.8048,
     "geom:longitude":16.30559,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"0647",
+    "gn:asciiname":"Velky Karlov",
+    "gn:country_code":"CZ",
+    "gn:dem":207,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13580028,
+    "gn:latitude":48.8048,
+    "gn:longitude":16.30559,
+    "gn:modification_date":"2026-01-22",
+    "gn:name":"Velk\u00fd Karlov",
     "gn:population":407,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682423 (Jihomoravsk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13580028: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13580028"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895016344,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Velk\u00fd Karlov",
     "wof:parent_id":85682423,
     "wof:placetype":"locality",

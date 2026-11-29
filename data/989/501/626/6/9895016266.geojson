@@ -9,6 +9,19 @@
     "geom:bbox":"12.23528,50.21936,12.23528,50.21936",
     "geom:latitude":50.21936,
     "geom:longitude":12.23528,
+    "gn:admin1_code":"81",
+    "gn:admin2_code":"0411",
+    "gn:asciiname":"Vernerov",
+    "gn:country_code":"CZ",
+    "gn:dem":651,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13526736,
+    "gn:latitude":50.21936,
+    "gn:longitude":12.23528,
+    "gn:modification_date":"2025-09-21",
+    "gn:name":"Vern\u00e9\u0159ov",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682447 (Karlovarsk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13526736: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13526736"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016266,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Vern\u00e9\u0159ov",
     "wof:parent_id":85682447,
     "wof:placetype":"locality",

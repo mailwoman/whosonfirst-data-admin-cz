@@ -9,7 +9,20 @@
     "geom:bbox":"15.91821,50.41108,15.91821,50.41108",
     "geom:latitude":50.41108,
     "geom:longitude":15.91821,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"0525",
+    "gn:asciiname":"Vlckovice v Podkrkonosi",
+    "gn:country_code":"CZ",
+    "gn:dem":290,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13579999,
+    "gn:latitude":50.41108,
+    "gn:longitude":15.91821,
+    "gn:modification_date":"2026-02-03",
+    "gn:name":"Vl\u010dkovice v Podkrkono\u0161\u00ed",
     "gn:population":364,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682465 (Kr\u00e1lov\u00e9hradeck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13579999: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13579999"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895016338,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Vl\u010dkovice v Podkrkono\u0161\u00ed",
     "wof:parent_id":85682465,
     "wof:placetype":"locality",

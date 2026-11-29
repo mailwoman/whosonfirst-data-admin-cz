@@ -9,6 +9,19 @@
     "geom:bbox":"13.42599,49.16868,13.42599,49.16868",
     "geom:latitude":49.16868,
     "geom:longitude":13.42599,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"0322",
+    "gn:asciiname":"Zezulka",
+    "gn:country_code":"CZ",
+    "gn:dem":673,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13526856,
+    "gn:latitude":49.16868,
+    "gn:longitude":13.42599,
+    "gn:modification_date":"2025-09-25",
+    "gn:name":"\u017de\u017eulka",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682433 (Plze\u0148sk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13526856: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13526856"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016284,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"\u017de\u017eulka",
     "wof:parent_id":85682433,
     "wof:placetype":"locality",

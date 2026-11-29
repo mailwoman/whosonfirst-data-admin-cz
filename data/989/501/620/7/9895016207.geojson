@@ -9,6 +9,19 @@
     "geom:bbox":"16.93257,50.43606,16.93257,50.43606",
     "geom:latitude":50.43606,
     "geom:longitude":16.93257,
+    "gn:admin1_code":"84",
+    "gn:admin2_code":"0711",
+    "gn:asciiname":"Kamenicka",
+    "gn:country_code":"CZ",
+    "gn:dem":303,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12041332,
+    "gn:latitude":50.43606,
+    "gn:longitude":16.93257,
+    "gn:modification_date":"2019-04-14",
+    "gn:name":"Kameni\u010dka",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682455 (Olomouck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12041332: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12041332"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016207,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Kameni\u010dka",
     "wof:parent_id":85682455,
     "wof:placetype":"locality",

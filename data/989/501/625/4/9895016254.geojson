@@ -9,6 +9,19 @@
     "geom:bbox":"15.09693,50.86746,15.09693,50.86746",
     "geom:latitude":50.86746,
     "geom:longitude":15.09693,
+    "gn:admin1_code":"83",
+    "gn:admin2_code":"0513",
+    "gn:asciiname":"Ullersdorf",
+    "gn:country_code":"CZ",
+    "gn:dem":517,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13494339,
+    "gn:latitude":50.86746,
+    "gn:longitude":15.09693,
+    "gn:modification_date":"2025-07-28",
+    "gn:name":"Ullersdorf",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682473 (Libereck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13494339: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13494339"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016254,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Ullersdorf",
     "wof:parent_id":85682473,
     "wof:placetype":"locality",

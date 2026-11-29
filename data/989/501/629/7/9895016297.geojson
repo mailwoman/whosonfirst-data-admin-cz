@@ -9,6 +9,20 @@
     "geom:bbox":"15.23307,49.13467,15.23307,49.13467",
     "geom:latitude":49.13467,
     "geom:longitude":15.23307,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"0313",
+    "gn:asciiname":"Jalovci",
+    "gn:country_code":"CZ",
+    "gn:dem":618,
+    "gn:elevation":624,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13535584,
+    "gn:latitude":49.13467,
+    "gn:longitude":15.23307,
+    "gn:modification_date":"2025-10-23",
+    "gn:name":"Jalov\u010d\u00ed",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682415 (Jiho\u010desk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13535584: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13535584"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +72,7 @@
         }
     ],
     "wof:id":9895016297,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Jalov\u010d\u00ed",
     "wof:parent_id":85682415,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"13.77633,48.91993,13.77633,48.91993",
     "geom:latitude":48.91993,
     "geom:longitude":13.77633,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"0315",
+    "gn:asciiname":"Vlci Jamy",
+    "gn:country_code":"CZ",
+    "gn:dem":755,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13526907,
+    "gn:latitude":48.91993,
+    "gn:longitude":13.77633,
+    "gn:modification_date":"2025-09-27",
+    "gn:name":"Vl\u010d\u00ed J\u00e1my",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682415 (Jiho\u010desk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13526907: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13526907"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016289,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Vl\u010d\u00ed J\u00e1my",
     "wof:parent_id":85682415,
     "wof:placetype":"locality",

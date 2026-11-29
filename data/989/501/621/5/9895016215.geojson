@@ -9,6 +9,19 @@
     "geom:bbox":"16.43181,49.54574,16.43181,49.54574",
     "geom:latitude":49.54574,
     "geom:longitude":16.43181,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"0641",
+    "gn:asciiname":"Chrov",
+    "gn:country_code":"CZ",
+    "gn:dem":540,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12123379,
+    "gn:latitude":49.54574,
+    "gn:longitude":16.43181,
+    "gn:modification_date":"2020-01-31",
+    "gn:name":"Chrov",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682423 (Jihomoravsk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12123379: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12123379"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016215,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Chrov",
     "wof:parent_id":85682423,
     "wof:placetype":"locality",

@@ -9,7 +9,21 @@
     "geom:bbox":"16.17574,50.14738,16.17574,50.14738",
     "geom:latitude":50.14738,
     "geom:longitude":16.17574,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"0524",
+    "gn:asciiname":"Hribiny-Ledska",
+    "gn:country_code":"CZ",
+    "gn:dem":291,
+    "gn:elevation":317,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13592057,
+    "gn:latitude":50.14738,
+    "gn:longitude":16.17574,
+    "gn:modification_date":"2026-03-11",
+    "gn:name":"H\u0159ibiny-Ledsk\u00e1",
     "gn:population":391,
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF region 85682465 (Kr\u00e1lov\u00e9hradeck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13592057: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13592057"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +73,7 @@
         }
     ],
     "wof:id":9895016363,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"H\u0159ibiny-Ledsk\u00e1",
     "wof:parent_id":85682465,
     "wof:placetype":"locality",

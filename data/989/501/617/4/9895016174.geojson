@@ -9,6 +9,19 @@
     "geom:bbox":"17.64428,49.23629,17.64428,49.23629",
     "geom:latitude":49.23629,
     "geom:longitude":17.64428,
+    "gn:admin1_code":"90",
+    "gn:admin2_code":"0724",
+    "gn:asciiname":"Mladcova",
+    "gn:country_code":"CZ",
+    "gn:dem":291,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3070541,
+    "gn:latitude":49.23629,
+    "gn:longitude":17.64428,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Mladcov\u00e1",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682419 (Zl\u00ednsk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3070541: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3070541"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016174,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Mladcov\u00e1",
     "wof:parent_id":85682419,
     "wof:placetype":"locality",

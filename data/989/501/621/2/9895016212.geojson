@@ -9,6 +9,19 @@
     "geom:bbox":"17.28729,50.01906,17.28729,50.01906",
     "geom:latitude":50.01906,
     "geom:longitude":17.28729,
+    "gn:admin1_code":"85",
+    "gn:admin2_code":"0801",
+    "gn:asciiname":"Karlov pod Pradedem",
+    "gn:country_code":"CZ",
+    "gn:dem":704,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12122814,
+    "gn:latitude":50.01906,
+    "gn:longitude":17.28729,
+    "gn:modification_date":"2020-01-22",
+    "gn:name":"Karlov pod Prad\u011bdem",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682451 (Moravskoslezsk\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12122814: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12122814"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016212,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Karlov pod Prad\u011bdem",
     "wof:parent_id":85682451,
     "wof:placetype":"locality",

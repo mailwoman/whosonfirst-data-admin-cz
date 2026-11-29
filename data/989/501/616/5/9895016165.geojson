@@ -9,6 +9,19 @@
     "geom:bbox":"14.07057,50.68602,14.07057,50.68602",
     "geom:latitude":50.68602,
     "geom:longitude":14.07057,
+    "gn:admin1_code":"89",
+    "gn:admin2_code":"0427",
+    "gn:asciiname":"Zezice",
+    "gn:country_code":"CZ",
+    "gn:dem":371,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3061509,
+    "gn:latitude":50.68602,
+    "gn:longitude":14.07057,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"\u017de\u017eice",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682469 (\u00dasteck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3061509: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3061509"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016165,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"\u017de\u017eice",
     "wof:parent_id":85682469,
     "wof:placetype":"locality",

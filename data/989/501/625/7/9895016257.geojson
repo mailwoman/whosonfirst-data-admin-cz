@@ -9,6 +9,19 @@
     "geom:bbox":"15.27714,50.73791,15.27714,50.73791",
     "geom:latitude":50.73791,
     "geom:longitude":15.27714,
+    "gn:admin1_code":"83",
+    "gn:admin2_code":"0512",
+    "gn:asciiname":"Horni Tanvald",
+    "gn:country_code":"CZ",
+    "gn:dem":518,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13494343,
+    "gn:latitude":50.73791,
+    "gn:longitude":15.27714,
+    "gn:modification_date":"2025-07-28",
+    "gn:name":"Horn\u00ed Tanvald",
+    "gn:timezone":"Europe/Prague",
     "iso:country":"CZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682473 (Libereck\u00fd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13494343: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13494343"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016257,
-    "wof:lastmodified":1795735062,
+    "wof:lastmodified":1795932441,
     "wof:name":"Horn\u00ed Tanvald",
     "wof:parent_id":85682473,
     "wof:placetype":"locality",
