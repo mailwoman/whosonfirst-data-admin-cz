@@ -16,6 +16,20 @@
     "lbl:latitude":50.086451,
     "lbl:longitude":14.421448,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85900929 name=Praha 1-StarA MATsto language=ces privateuse=colloquial: \"Three ces rows are mojibake of \"Praha 1-Star\u00e9 M\u011bsto\".\"",
+            "property":"name:ces_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85900929 name=Praha 1-StarA MAeTsto language=ces privateuse=colloquial: \"Three ces rows are mojibake of \"Praha 1-Star\u00e9 M\u011bsto\".\"",
+            "property":"name:ces_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85900929 name=Praha 1-Star\u00e3 M\u00e4\u0167sto language=ces privateuse=variant: \"Three ces rows are mojibake of \"Praha 1-Star\u00e9 M\u011bsto\".\"",
+            "property":"name:ces_x_variant"
+        }
+    ],
     "mps:latitude":50.087226,
     "mps:longitude":14.423021,
     "mz:hierarchy_label":1,
@@ -59,16 +73,11 @@
         "Star\u00e9 M\u011bsto"
     ],
     "name:ces_x_colloquial":[
-        "Praha 1-StarA MATsto",
-        "Praha 1-StarA MAeTsto",
         "Praha 1-Stare Mesto",
         "Stare Mesto"
     ],
     "name:ces_x_preferred":[
         "Star\u00e9 M\u011bsto"
-    ],
-    "name:ces_x_variant":[
-        "Praha 1-Star\u00e3 M\u00e4\u0167sto"
     ],
     "name:dan_x_preferred":[
         "Star\u00e9 M\u011bsto"
@@ -250,7 +259,7 @@
     "wof:lang":[
         "cze"
     ],
-    "wof:lastmodified":1690869297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stare Mesto",
     "wof:parent_id":101748113,
     "wof:placetype":"neighbourhood",

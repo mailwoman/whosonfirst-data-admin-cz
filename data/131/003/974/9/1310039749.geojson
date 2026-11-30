@@ -27,6 +27,12 @@
     "lbl:bbox":"14.01741,49.90691,14.05741,49.94691",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554537463017: \"94754f27-2506-4d70-950a-83d2d3d69321\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3072685
+        "gn:id":3072685,
+        "ovtr:id":"94754f27-2506-4d70-950a-83d2d3d69321"
     },
     "wof:country":"CZ",
     "wof:geomhash":"0cdbbb786a42a4bece3dc977b5aed58c",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1310039749,
-    "wof:lastmodified":1566710522,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krizatka",
     "wof:parent_id":85682461,
     "wof:placetype":"locality",

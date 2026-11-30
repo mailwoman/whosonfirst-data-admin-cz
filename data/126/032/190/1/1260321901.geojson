@@ -27,6 +27,12 @@
     "lbl:bbox":"13.13329,49.28551,13.17329,49.32551",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8701256934216: \"6f5cc9df-33c8-4f78-ae64-e65f3b3a883a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3078287
+        "gn:id":3078287,
+        "ovtr:id":"6f5cc9df-33c8-4f78-ae64-e65f3b3a883a"
     },
     "wof:country":"CZ",
     "wof:geomhash":"bc6e7970731814c5174269aec4033c91",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1260321901,
-    "wof:lastmodified":1566710475,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bystrice na Uhlavou",
     "wof:parent_id":85682433,
     "wof:placetype":"locality",

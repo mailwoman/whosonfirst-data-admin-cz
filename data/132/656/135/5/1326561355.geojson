@@ -27,6 +27,12 @@
     "lbl:bbox":"14.21002,49.30034,14.25002,49.34034",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8367936571042: \"402945e4-e00b-46e9-8855-ffb0b875696b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3067459
+        "gn:id":3067459,
+        "ovtr:id":"402945e4-e00b-46e9-8855-ffb0b875696b"
     },
     "wof:country":"CZ",
     "wof:geomhash":"6d2491b42bba6b19a05a5e1e90daa54c",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1326561355,
-    "wof:lastmodified":1566710046,
+    "wof:lastmodified":1796066469,
     "wof:name":"Probylov",
     "wof:parent_id":85682415,
     "wof:placetype":"locality",

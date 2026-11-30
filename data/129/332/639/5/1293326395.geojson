@@ -27,6 +27,12 @@
     "lbl:bbox":"15.07794,49.1289,15.11794,49.1689",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8123173394761: \"2f9e3396-c089-4645-b2fc-82cc5b162558\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3076275
+        "gn:id":3076275,
+        "ovtr:id":"2f9e3396-c089-4645-b2fc-82cc5b162558"
     },
     "wof:country":"CZ",
     "wof:geomhash":"90eb991d79ff0e63bd4ce0a8e6abc881",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293326395,
-    "wof:lastmodified":1566710260,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dvoreccek",
     "wof:parent_id":85682415,
     "wof:placetype":"locality",

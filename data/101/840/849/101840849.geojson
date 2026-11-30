@@ -15,6 +15,13 @@
     "lbl:longitude":17.965026,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3063447: \"Vala\u0161sk\u00e9 Mezi\u0159\u00ed\u010d\u00ed\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3063447"
+        }
+    ],
     "mps:latitude":49.471965,
     "mps:longitude":17.965026,
     "mz:hierarchy_label":1,
@@ -199,7 +206,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3070768,
+        "gn:id":3063447,
         "gp:id":793828,
         "qs_pg:id":181756,
         "wd:id":"Q375651",
@@ -222,7 +229,7 @@
         }
     ],
     "wof:id":101840849,
-    "wof:lastmodified":1690869539,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vala\u0161sk\u00e9 Mezi\u0159\u00ed\u010d\u00ed",
     "wof:parent_id":85682419,
     "wof:placetype":"locality",

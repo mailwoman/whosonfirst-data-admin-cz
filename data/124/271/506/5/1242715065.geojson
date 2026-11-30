@@ -27,6 +27,12 @@
     "lbl:bbox":"13.19667,49.18,13.23667,49.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8978759857336: \"d8a553b2-57ca-4a03-bb38-d6827a90158b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3076131
+        "gn:id":3076131,
+        "ovtr:id":"d8a553b2-57ca-4a03-bb38-d6827a90158b"
     },
     "wof:country":"CZ",
     "wof:geomhash":"042172892d7b67c2515ec76a54a3fe76",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1242715065,
-    "wof:lastmodified":1566711209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Frischwinkel",
     "wof:parent_id":85682433,
     "wof:placetype":"locality",

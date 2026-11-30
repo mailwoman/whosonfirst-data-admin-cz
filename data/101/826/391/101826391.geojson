@@ -17,6 +17,13 @@
     "lbl:longitude":15.941999,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3061695: \"\u017d\u010f\u00e1r nad S\u00e1zavou\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3061695"
+        }
+    ],
     "mps:latitude":49.5598,
     "mps:longitude":15.941999,
     "mz:hierarchy_label":1,
@@ -227,7 +234,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"0705cb80-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":3061718,
+        "gn:id":3061695,
         "gp:id":801889,
         "qs_pg:id":459856,
         "wd:id":"Q394453",
@@ -255,7 +262,7 @@
     "wof:lang":[
         "cze"
     ],
-    "wof:lastmodified":1690869352,
+    "wof:lastmodified":1796066469,
     "wof:name":"\u017d\u010f\u00e1r nad S\u00e1zavou",
     "wof:parent_id":85682429,
     "wof:placetype":"locality",

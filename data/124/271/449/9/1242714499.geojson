@@ -27,6 +27,12 @@
     "lbl:bbox":"14.30368,49.59555,14.34368,49.63555",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8562745425522: \"c668ab04-d56c-4e89-b453-8dbc0457208e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3068205
+        "gn:id":3068205,
+        "ovtr:id":"c668ab04-d56c-4e89-b453-8dbc0457208e"
     },
     "wof:country":"CZ",
     "wof:geomhash":"c16daba06f9052f5c74c490ae9280ef7",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1242714499,
-    "wof:lastmodified":1566711208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pleiste",
     "wof:parent_id":85682461,
     "wof:placetype":"locality",

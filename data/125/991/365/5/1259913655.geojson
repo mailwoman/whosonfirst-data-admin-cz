@@ -27,6 +27,12 @@
     "lbl:bbox":"13.1617,49.81129,13.2017,49.85129",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819095527985: \"0a7ee1ab-4046-4fc7-9877-a1def1124190\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3071723
+        "gn:id":3071723,
+        "ovtr:id":"0a7ee1ab-4046-4fc7-9877-a1def1124190"
     },
     "wof:country":"CZ",
     "wof:geomhash":"471e86fd5bd7e21c8781f1a5de4eef8f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259913655,
-    "wof:lastmodified":1566711237,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lichtenstadt",
     "wof:parent_id":85682433,
     "wof:placetype":"locality",

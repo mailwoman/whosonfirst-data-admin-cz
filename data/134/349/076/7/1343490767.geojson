@@ -27,6 +27,12 @@
     "lbl:bbox":"15.07228,49.43029,15.11228,49.47029",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155363934873: \"cec594f1-66c3-4955-a266-a4740a604068\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3071681
+        "gn:id":3071681,
+        "ovtr:id":"cec594f1-66c3-4955-a266-a4740a604068"
     },
     "wof:country":"CZ",
     "wof:geomhash":"5f7e8b25b459934e948497d8f70d8859",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1343490767,
-    "wof:lastmodified":1566710132,
+    "wof:lastmodified":1796066469,
     "wof:name":"Litohosl'",
     "wof:parent_id":85682429,
     "wof:placetype":"locality",

@@ -17,6 +17,12 @@
     "lbl:latitude":49.176746,
     "lbl:longitude":17.518955,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=101779861 name=Otrokovice: \"Kv\u00edtkovice is a municipal part of Otrokovice, not of the neighbouring town Napajedla; the Otrokovice locality is 101779861.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":49.175449,
     "mps:longitude":17.525472,
     "mz:hierarchy_label":0,
@@ -169,10 +175,10 @@
     "src:lbl_centroid":"yerbashapes",
     "src:population":"geonames",
     "wof:belongsto":[
-        102191581,
-        101779863,
         85633105,
-        85682419
+        85682419,
+        101779861,
+        102191581
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -192,7 +198,7 @@
         {
             "continent_id":102191581,
             "country_id":85633105,
-            "locality_id":101779863,
+            "locality_id":101779861,
             "neighbourhood_id":85900721,
             "region_id":85682419
         }
@@ -201,9 +207,9 @@
     "wof:lang":[
         "cze"
     ],
-    "wof:lastmodified":1690869291,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kvitkovice",
-    "wof:parent_id":101779863,
+    "wof:parent_id":101779861,
     "wof:placetype":"neighbourhood",
     "wof:population":18857,
     "wof:population_rank":6,

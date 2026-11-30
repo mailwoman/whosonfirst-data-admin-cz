@@ -17,6 +17,21 @@
     "lbl:longitude":14.026259,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3063548: \"\u00dast\u00ed nad Labem\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3063548"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101748139 name=Okres \u00dast\u00ed nad Labem language=ceb privateuse=preferred: \"Okres \u00dast\u00ed nad Labem is the surrounding district, an administrative unit, not a name of the city.\"",
+            "property":"name:ceb_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101748139 name=\u098f\u09a8\u09cd\u09a4\u09cb \u0995\u09be\u09a8\u09cd\u099f\u09bf language=ben privateuse=preferred: \"The Bengali row transliterates to 'Ento Kanti' (a '... County' string) and bears no relation to \u00dast\u00ed nad Labem.\"",
+            "property":"name:ben_x_preferred"
+        }
+    ],
     "mps:latitude":50.668838,
     "mps:longitude":14.026259,
     "mz:hierarchy_label":1,
@@ -44,17 +59,11 @@
         "\u0423\u0441\u044c\u0446\u0456-\u043d\u0430\u0434-\u041b\u0430\u0431\u044d\u043c",
         "\u0423\u0441\u0446\u0456-\u043d\u0430\u0434-\u041b\u0430\u0431\u0435\u043c"
     ],
-    "name:ben_x_preferred":[
-        "\u098f\u09a8\u09cd\u09a4\u09cb \u0995\u09be\u09a8\u09cd\u099f\u09bf"
-    ],
     "name:bul_x_preferred":[
         "\u0423\u0441\u0442\u0438 \u043d\u0430\u0434 \u041b\u0430\u0431\u0435"
     ],
     "name:cat_x_preferred":[
         "\u00dast\u00ed nad Labem"
-    ],
-    "name:ceb_x_preferred":[
-        "Okres \u00dast\u00ed nad Labem"
     ],
     "name:ceb_x_variant":[
         "\u00dast\u00ed nad Labem"
@@ -445,7 +454,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"06fb5506-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":3063553,
+        "gn:id":3063548,
         "gp:id":800257,
         "qs_pg:id":803355,
         "wd:id":"Q156974"
@@ -472,7 +481,7 @@
     "wof:lang":[
         "cze"
     ],
-    "wof:lastmodified":1690869416,
+    "wof:lastmodified":1796066469,
     "wof:name":"\u00dast\u00ed nad Labem",
     "wof:parent_id":85682469,
     "wof:placetype":"locality",

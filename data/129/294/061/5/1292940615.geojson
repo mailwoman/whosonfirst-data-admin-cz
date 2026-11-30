@@ -27,6 +27,12 @@
     "lbl:bbox":"16.17213,49.48002,16.21213,49.52002",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8109245913962: \"f7288aec-a782-44e7-9dc4-9f95a20a5251\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3075220
+        "gn:id":3075220,
+        "ovtr:id":"f7288aec-a782-44e7-9dc4-9f95a20a5251"
     },
     "wof:country":"CZ",
     "wof:geomhash":"0df8ded2a661584982c9efc4035d7dfe",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1292940615,
-    "wof:lastmodified":1566710222,
+    "wof:lastmodified":1796066469,
     "wof:name":"Horni Rozinkaka",
     "wof:parent_id":85682429,
     "wof:placetype":"locality",

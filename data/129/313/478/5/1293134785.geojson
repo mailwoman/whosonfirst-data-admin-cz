@@ -27,6 +27,12 @@
     "lbl:bbox":"18.23,49.66333,18.27,49.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8284008642494: \"62221ebf-2bbb-41d4-a73d-ff12f5af0358\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3068252
+        "gn:id":3068252,
+        "ovtr:id":"62221ebf-2bbb-41d4-a73d-ff12f5af0358"
     },
     "wof:country":"CZ",
     "wof:geomhash":"1b8cf6f12a74f84da21048bf50406fd2",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1293134785,
-    "wof:lastmodified":1566710240,
+    "wof:lastmodified":1796066469,
     "wof:name":"Placnik",
     "wof:parent_id":85682451,
     "wof:placetype":"locality",

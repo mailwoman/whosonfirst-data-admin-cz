@@ -15,6 +15,12 @@
     "lbl:longitude":15.590803,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101826409 name=Igawa language=cze privateuse=variant: \"Igawa is Ig\u0142awa with the letter \u0142 dropped, and it is tagged Czech although the form is Polish.\"",
+            "property":"name:cze_x_variant"
+        }
+    ],
     "mps:latitude":49.400043,
     "mps:longitude":15.590803,
     "mz:hierarchy_label":1,
@@ -52,9 +58,6 @@
     ],
     "name:cze_x_colloquial":[
         "Iglawa"
-    ],
-    "name:cze_x_variant":[
-        "Igawa"
     ],
     "name:dan_x_preferred":[
         "Jihlava"
@@ -395,7 +398,7 @@
     "wof:lang":[
         "cze"
     ],
-    "wof:lastmodified":1690869367,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jihlava",
     "wof:parent_id":85682429,
     "wof:placetype":"locality",
